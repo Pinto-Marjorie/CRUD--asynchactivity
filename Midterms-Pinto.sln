@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Midterms-Pinto", "Midterms-Pinto\Midterms-Pinto.csproj", "{EE7A6B36-1B6C-4B3C-94EB-E694157A7CD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE7A6B36-1B6C-4B3C-94EB-E694157A7CD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE7A6B36-1B6C-4B3C-94EB-E694157A7CD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE7A6B36-1B6C-4B3C-94EB-E694157A7CD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE7A6B36-1B6C-4B3C-94EB-E694157A7CD7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {601BB74D-7860-49BA-B358-74719F7CF5BC}
+	EndGlobalSection
+EndGlobal
